@@ -13,7 +13,7 @@
 4. [Alternativas de sistema](#alternativas)
 
 
-## Resumen ejecutivo <a name="resumenEjecutivo"></a>
-## Esquema de estudio de sistemas <a name="esquema"></a>
-## Recomendaciones de los analistas de sistemas <a name="recomendaciones"></a>
-## Alternativas de sistema <a name="alternativas"></a>
+# Resumen ejecutivo <a name="resumenEjecutivo"></a>
+# Esquema de estudio de sistemas <a name="esquema"></a>
+# Recomendaciones de los analistas de sistemas <a name="recomendaciones"></a>
+# Alternativas de sistema <a name="alternativas"></a>
