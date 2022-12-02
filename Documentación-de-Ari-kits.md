@@ -6,21 +6,14 @@
 
 **EEST N°4 | 7°3** 
 
-| Contenidos |
-| Resumen ejecutivo |
-| Esquema de estudio de sistemas |
-| Alternativas de sistema |
-| Recomendaciones de los analistas de sistemas |
-| Alternativas de sistema |
-
-# Table of Contents
-1. [Example](#example)
-2. [Example2](#example2)
-3. [Third Example](#third-example)
-4. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
+# Contenidos
+1. [Resumen ejecutivo](#resumenEjecutivo)
+2. [Esquema de estudio de sistemas](#esquema)
+3. [Recomendaciones de los analistas de sistemas](#recomendaciones)
+4. [Alternativas de sistema](#alternativas)
 
 
-## Example
-## Example2
-## Third Example
-## [Fourth Example](http://www.fourthexample.com)
+## Resumen ejecutivo <a name="resumenEjecutivo"></a>
+## Esquema de estudio de sistemas <a name="esquema"></a>
+## Recomendaciones de los analistas de sistemas <a name="recomendaciones"></a>
+## Alternativas de sistema <a name="alternativas"></a>
